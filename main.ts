@@ -4,7 +4,7 @@
         <meta charset="UTF-8" >
             <title>3D Shooter Engine Base < /title>
                 < style >
-                body { margin: 0; overflow: hidden; font - family: sans - serif; background: #000; }
+                body  margin: 0; overflow: hidden; font - family: sans - serif; background: #000; }
     #crosshair {
     position: absolute; top: 50 %; left: 50 %;
     width: 10px; height: 10px;
